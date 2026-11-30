@@ -1,6 +1,3 @@
-from turtle import pos
-
-
 class Node:
     def __init__(self,val):
         self.val = val
@@ -48,7 +45,29 @@ class SinglyLinkdedlist:
                 count += 1
             prev_node.next = new_node
             new_node.next = current
-            
+
+    # delete() use for delete the element 
+    def delete(self,val):
+        temp = self.head
+        if temp.next is not None :
+            if temp.val == val:
+                self.head = temp.next
+                return
+            else:
+                found = False
+                prev = None
+                while temp is not None:
+                    if temp.val == val:
+                        found= True
+                        break
+                    prev = temp
+                    temp = temp.next
+                if found:
+                    prev.next = temp.next
+                    del temp
+                    return
+                else:
+                    print("Node not found")
  
 sll = SinglyLinkdedlist()
 sll.append(10)
