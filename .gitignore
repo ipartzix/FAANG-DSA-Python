@@ -12,6 +12,7 @@ __pycache__/
 # IDE
 .vscode/
 .idea/
+.zed/
 
 # OS
 .DS_Store
