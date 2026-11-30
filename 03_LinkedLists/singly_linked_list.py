@@ -1,3 +1,6 @@
+from turtle import pos
+
+
 class Node:
     def __init__(self,val):
         self.val = val
@@ -29,7 +32,23 @@ class SinglyLinkdedlist:
                 print(current.val , end = " ")
                 current = current.next
 
- # course 223: 10
+    # insert() is a built-in list method that adds a single element at a specific index
+    def insert(self,val ,position):
+        new_node = Node(val)
+        if position == 0:
+            new_node.next = self.head
+            self.head = new_node
+        else:
+            current = self.head
+            prev_node = current
+            count = 0
+            while current is not None and count < position:
+                prev_node = current
+                current = current.next
+                count += 1
+            prev_node.next = new_node
+            new_node.next = current
+            
  
 sll = SinglyLinkdedlist()
 sll.append(10)
