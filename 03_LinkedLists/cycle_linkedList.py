@@ -7,7 +7,7 @@
 #         self.val = x
 #         self.next = None
 
-# broutforce 
+# broutforce
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
         temp = head
@@ -21,3 +21,23 @@ class Solution:
         return False
 
 # optimal
+
+
+# Definition for singly-linked list.
+# class ListNode:
+#     def __init__(self, x):
+#         self.val = x
+#         self.next = None
+
+
+    def hasCycle(self, head: Optional[ListNode]) -> bool:
+        temp = head
+        slow_p = head
+        fast_p = head
+        while fast_p != None and fast_p.next != None:
+            slow_p = slow_p.next
+            fast_p = fast_p.next.next
+
+            if slow_p == fast_p:
+                return True
+        return False
