@@ -17,7 +17,7 @@ class Solution:
                     previous.next = next_node
 
                 # Update next node
-                if next_node:
+                if next_node: #if next_node is not None:
                     next_node.prev = previous
 
                 # Update head
