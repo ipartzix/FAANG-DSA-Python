@@ -1,6 +1,6 @@
 # leetcode : https://leetcode.com/problems/1-bit-and-2-bit-characters/
 # 717. 1-bit and 2-bit Characters
-# 
+ 
 class Solution:
     def isOneBitCharacter(self, bits: list[int]) -> bool:
         i = 0
